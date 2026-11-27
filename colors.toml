@@ -1,0 +1,45 @@
+# Stella Maris — a light Marian theme in blue and gold only.
+# Whitegold's warm ivory ground and navy-black ink as neutrals; every colour
+# is a shade of Marian (lapis) blue or burnished gold. In the terminal, the
+# "warm" slots (red, yellow, orange) are golds and the "cool" slots (green,
+# cyan, blue, magenta) are blues, so errors and removals read as gold,
+# additions and info as blue.
+
+mode = "light"
+
+accent = "#1F3F8A"
+cursor = "#7A5C0C"
+selection = "#BCC4D4"
+muted = "#565E78"
+
+background = "#DEDBC8"
+dark_background = "#D5D2BF"
+darker_background = "#CBC8B4"
+lighter_background = "#E9E6D3"
+
+foreground = "#141B33"
+dark_foreground = "#6A7189"
+light_foreground = "#2A3048"
+bright_foreground = "#0C1024"
+
+selection_foreground = "#141B33"
+selection_background = "#B7C1D6"
+
+hyprland_active_border = "rgba(1F3F8Aee) rgba(A8862Aee) 45deg"
+hyprland_inactive_border = "rgba(B3A372aa)"
+
+red = "#876500"
+yellow = "#735700"
+orange = "#7C5E00"
+brown = "#1A2A55"
+green = "#2B5C98"
+cyan = "#1D5A84"
+blue = "#1F3F8A"
+magenta = "#2A3A66"
+
+bright_red = "#926E00"
+bright_yellow = "#7E6000"
+bright_green = "#3A6AA6"
+bright_cyan = "#286A96"
+bright_blue = "#33549A"
+bright_magenta = "#3A4B80"

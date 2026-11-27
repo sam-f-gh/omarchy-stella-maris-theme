@@ -1,0 +1,146 @@
+# Omarchy shell surfaces for Stella Maris.
+# Opaque ivory panels framed by the Marian blue → gold border, blue for focus
+# and attention, gold for chosen/selected state and for errors.
+
+[bar]
+background = "#DEDBC8"
+background-alpha = 1.0
+text = "#141B33"
+active = "#1F3F8A"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(1F3F8Aee) rgba(A8862Aee) 45deg"
+active-border-foreground = "#141B33"
+
+[controls]
+normal-color = "#141B33"
+normal-fill-alpha = 0.04
+normal-border = "#B3A372"
+normal-border-width = 1
+normal-border-alpha = 0.60
+
+hover-cursor-color = "#1F3F8A"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border = "#1F3F8A"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.45
+
+focus-color = "#1F3F8A"
+focus-fill-alpha = 0.12
+focus-border = "#1F3F8A"
+focus-border-width = 1
+focus-border-alpha = 0.85
+
+selected-color = "#A8862A"
+selected-fill-alpha = 0.22
+selected-border = "#7A5C0C"
+selected-border-width = 1
+selected-border-alpha = 0.70
+
+pressed-color = "#1F3F8A"
+pressed-fill-alpha = 0.22
+selection-color = "#B7C1D6"
+selection-fill-alpha = 0.60
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#DEDBC8"
+background-alpha = 1.0
+text = "#141B33"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+
+[tooltip]
+background = "#E9E6D3"
+background-alpha = 1.0
+text = "#141B33"
+border = "#A8862A"
+border-alpha = 0.90
+border-width = 1
+
+[notifications]
+background = "#DEDBC8"
+background-alpha = 1.0
+text = "#141B33"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+countdown = "#A8862A"
+
+[launcher]
+background = "#DEDBC8"
+background-alpha = 1.0
+text = "#141B33"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+scrim = "#141B33"
+scrim-alpha = 0.0
+selected-background = "#B7C1D6"
+selected-background-alpha = 0.70
+selected-text = "#1F3F8A"
+selected-border = "#A8862A"
+selected-border-alpha = 0.60
+selected-border-width = 1
+
+[menu]
+background = "#DEDBC8"
+background-alpha = 1.0
+text = "#141B33"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+scrim = "#141B33"
+scrim-alpha = 0.0
+selected-background = "#B7C1D6"
+selected-background-alpha = 0.70
+selected-text = "#1F3F8A"
+selected-border = "#A8862A"
+selected-border-alpha = 0.60
+selected-border-width = 1
+
+[polkit]
+background = "#DEDBC8"
+background-alpha = 1.0
+text = "#141B33"
+text-error = "#876500"
+border = "hyprland.active-border"
+border-error = "#876500"
+border-alpha = 1.0
+border-width = 2
+scrim = "#141B33"
+scrim-alpha = 0.18
+accent = "#1F3F8A"
+
+[lock]
+background = "#DEDBC8"
+background-alpha = 0.92
+text = "#141B33"
+placeholder = "#565E78B3"
+text-error = "#876500"
+border = "hyprland.active-border"
+border-active = "hyprland.active-border"
+border-error = "#876500"
+border-alpha = 1.0
+border-width = 2
+selection = "#1F3F8A"
+selection-alpha = 0.30
+
+[image-picker]
+scrim = "#141B33"
+scrim-alpha = 0.18
+text = "#141B33"
+selected-border = "#1F3F8A"
+selected-border-alpha = 1.0
+unselected-border = "#A8862A"
+unselected-border-alpha = 0.55
