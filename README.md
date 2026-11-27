@@ -39,10 +39,30 @@ and body text 12:1.
 All four are 3840×2400 and full-bleed. The paintings are in the public domain; the
 reproductions come from Wikimedia Commons, where they are tagged PD-Art / PD-old.
 
-1. **Sassoferrato**, *The Virgin in Prayer* (1640–50), National Gallery, London.
-2. **Carlo Dolci**, *Mater Dolorosa* (c. 1655). The oval's edge fades into the painting's own dark ground.
-3. **Sassoferrato**, *The Virgin and Child Embracing* (1660–85), National Gallery, London. Cropped to 16:10.
-4. **William-Adolphe Bouguereau**, *The Virgin with Angels* (1900). Cropped to Mary, the Child and the crown of twelve stars, with tones warmed slightly.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="backgrounds/1-sassoferrato-virgin-in-prayer.jpg"><img src="assets/wallpapers/1-sassoferrato-virgin-in-prayer.jpg" alt="Sassoferrato, The Virgin in Prayer"></a>
+      <p><b>1. Sassoferrato</b>, <i>The Virgin in Prayer</i> (1640–50), National Gallery, London.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="backgrounds/2-dolci-mater-dolorosa.jpg"><img src="assets/wallpapers/2-dolci-mater-dolorosa.jpg" alt="Carlo Dolci, Mater Dolorosa"></a>
+      <p><b>2. Carlo Dolci</b>, <i>Mater Dolorosa</i> (c. 1655). The oval's edge fades into the painting's own dark ground.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="backgrounds/3-sassoferrato-virgin-and-child.jpg"><img src="assets/wallpapers/3-sassoferrato-virgin-and-child.jpg" alt="Sassoferrato, The Virgin and Child Embracing"></a>
+      <p><b>3. Sassoferrato</b>, <i>The Virgin and Child Embracing</i> (1660–85), National Gallery, London. Cropped to 16:10.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="backgrounds/4-bouguereau-virgin-with-angels.jpg"><img src="assets/wallpapers/4-bouguereau-virgin-with-angels.jpg" alt="William-Adolphe Bouguereau, The Virgin with Angels"></a>
+      <p><b>4. William-Adolphe Bouguereau</b>, <i>The Virgin with Angels</i> (1900). Cropped to Mary, the Child and the crown of twelve stars, with tones warmed slightly.</p>
+    </td>
+  </tr>
+</table>
+
+Click a thumbnail for the full 3840×2400 image.
 
 Wallpapers 1 and 2 are portrait paintings widened to 16:10. Their sides continue each
 painting's dark background, matched in tone, and the painting's edges are feathered into it.
