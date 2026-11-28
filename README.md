@@ -42,21 +42,21 @@ reproductions come from Wikimedia Commons, where they are tagged PD-Art / PD-old
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="backgrounds/1-sassoferrato-virgin-in-prayer.jpg"><img src="assets/wallpapers/1-sassoferrato-virgin-in-prayer.jpg" alt="Sassoferrato, The Virgin in Prayer"></a>
+      <a href="backgrounds/1-sassoferrato-virgin-in-prayer.webp"><img src="assets/wallpapers/1-sassoferrato-virgin-in-prayer.jpg" alt="Sassoferrato, The Virgin in Prayer"></a>
       <p><b>1. Sassoferrato</b>, <i>The Virgin in Prayer</i> (1640–50), National Gallery, London.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="backgrounds/2-dolci-mater-dolorosa.jpg"><img src="assets/wallpapers/2-dolci-mater-dolorosa.jpg" alt="Carlo Dolci, Mater Dolorosa"></a>
+      <a href="backgrounds/2-dolci-mater-dolorosa.webp"><img src="assets/wallpapers/2-dolci-mater-dolorosa.jpg" alt="Carlo Dolci, Mater Dolorosa"></a>
       <p><b>2. Carlo Dolci</b>, <i>Mater Dolorosa</i> (c. 1655). The oval's edge fades into the painting's own dark ground.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="backgrounds/3-sassoferrato-virgin-and-child.jpg"><img src="assets/wallpapers/3-sassoferrato-virgin-and-child.jpg" alt="Sassoferrato, The Virgin and Child Embracing"></a>
+      <a href="backgrounds/3-sassoferrato-virgin-and-child.webp"><img src="assets/wallpapers/3-sassoferrato-virgin-and-child.jpg" alt="Sassoferrato, The Virgin and Child Embracing"></a>
       <p><b>3. Sassoferrato</b>, <i>The Virgin and Child Embracing</i> (1660–85), National Gallery, London. Cropped to 16:10.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="backgrounds/4-bouguereau-virgin-with-angels.jpg"><img src="assets/wallpapers/4-bouguereau-virgin-with-angels.jpg" alt="William-Adolphe Bouguereau, The Virgin with Angels"></a>
+      <a href="backgrounds/4-bouguereau-virgin-with-angels.webp"><img src="assets/wallpapers/4-bouguereau-virgin-with-angels.jpg" alt="William-Adolphe Bouguereau, The Virgin with Angels"></a>
       <p><b>4. William-Adolphe Bouguereau</b>, <i>The Virgin with Angels</i> (1900). Cropped to Mary, the Child and the crown of twelve stars, with tones warmed slightly.</p>
     </td>
   </tr>
